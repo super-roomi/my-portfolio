@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+.backgroundus{
+    background-image: url("/Users/karam/Desktop/Portfolio/portfolio-project/public/img0.jpg");
+    background-position:center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+.grad{
+    background-image: linear-gradient(
+        to right,
+        #ffffff33
+      );
+    
+}
+
+.icon{
+  width: 33.1px;
+  height: 33.1px;
+  background-image: url('/public/Travel Enabled 120.png');
+  background-size: auto;
+  display: inline-block;
+  z-index: 9999;
+}
+
+.page-nav-back-bg{
+    width: 31.99px;
+    height: 33.1px;
+    background-image: url('/public/Travel Background XP.png');
+    background-size: auto;
+    display: inline-block;
+    z-index: 1;
+    background-position: 0 0;
+}
+
+.page-nav-forward-bg{
+    width: 33.1px;
+    height: 33.1px;
+    background-image: url('/public/Travel Background XP.png');
+    background-position: -31px 0;
+    z-index: 1;
+}
+
+.page-nav-back{
+    background-position: 0 0;
+}
+
+.page-nav-forward{
+    background-position: -32px 0;
+}
+
+.url-field{
+  width: 65%;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url('/public/ICON110_1.ico');
+  background-position: 1px 3px;
+  background-size: 14px; 
+  background-repeat: no-repeat;
+  padding-left: 22px;  
+}
+
+.web-control-buttons{
+  width: 33.1px;
+  height: 27.1px;
+  background-image: url('/public/Address Hot XP 120.png');
+  background-size: auto;
+  display: inline-block;
+  background-repeat: no-repeat;
+  z-index: 9999;
+}
+
+.arrow{
+    background-position: 0 0;
+}
+
+.stop{
+    background-position: -32px 0;
+}
+
+.refresh{
+    background-position: -64px 0;
+}
+
+.start-button{
+    position:absolute;
+    bottom: -14px;
+    left: -11px;
+    width: 85px;
+    overflow: hidden;
+}
+
+img#start{
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.glass::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    filter: blur(10px);
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.window{
+    margin: 0;
+    padding: 0;
+}
+
+.taskbar{
+    position: absolute;
+    border-radius: 0;
+    z-index: 9999 !important;
+}
+
+.start-menu{
+    position: absolute;
+    bottom: 65px;
+    height: 482px;
+    width: 428px;
+    z-index: 9999 !important;
+}
+
+.start-menu-sidebar-button{
+  cursor: pointer;
+  margin-bottom: 5px;
+  color: #eee;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  position: relative;
+  text-align: left;
+  border: transparent;
+  padding: 5px;
+  text-shadow: 1px 1px 0 #000, 1px 1px 2px #000, 0 0 16px #000
+}
+
+
